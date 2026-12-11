@@ -1,13 +1,13 @@
 {
-    "updated":  "2026-12-11T19:37:27Z",
+    "updated":  "2026-12-11T20:02:05Z",
     "method":  "vs. 10min stanice CHMU, poslednich 3 dni. weight_temp = softmax(-MAE teploty 2 m / 0.7); weight_precip = softmax(-Brier srazek (prah 0.1 mm) / 0.05); obe s podlahou 0.05. \u0027weight\u0027 = weight_temp (zpetna kompatibilita)",
     "per_model":  {
                       "ecmwf_ifs025":  {
                                            "mae_t":  1.37,
                                            "n":  268,
-                                           "weight":  0.231,
-                                           "weight_temp":  0.231,
-                                           "brier_precip":  0.2948,
+                                           "weight":  0.23,
+                                           "weight_temp":  0.23,
+                                           "brier_precip":  0.2836,
                                            "n_precip":  268,
                                            "weight_precip":  0.049
                                        },
@@ -18,7 +18,7 @@
                                       "weight_temp":  0.279,
                                       "brier_precip":  0.1418,
                                       "n_precip":  268,
-                                      "weight_precip":  0.55
+                                      "weight_precip":  0.549
                                   },
                       "icon_eu":  {
                                       "mae_t":  1.38,
@@ -46,7 +46,7 @@
                                     "dist_km":  23.2,
                                     "per_model":  {
                                                       "ecmwf_ifs025":  {
-                                                                           "mae":  2.60,
+                                                                           "mae":  2.59,
                                                                            "n":  67
                                                                        },
                                                       "icon_d2":  {
@@ -69,7 +69,7 @@
                                   "dist_km":  22.4,
                                   "per_model":  {
                                                     "ecmwf_ifs025":  {
-                                                                         "mae":  1.46,
+                                                                         "mae":  1.47,
                                                                          "n":  67
                                                                      },
                                                     "icon_d2":  {
@@ -92,7 +92,7 @@
                                      "dist_km":  3.7,
                                      "per_model":  {
                                                        "ecmwf_ifs025":  {
-                                                                            "mae":  0.90,
+                                                                            "mae":  0.92,
                                                                             "n":  67
                                                                         },
                                                        "icon_d2":  {
@@ -139,7 +139,7 @@
                                            {
                                                "cape_min":  0,
                                                "cape_max":  300,
-                                               "n":  5734,
+                                               "n":  5730,
                                                "storm_pct":  1.7
                                            },
                                            {
