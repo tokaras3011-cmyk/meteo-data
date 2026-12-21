@@ -1,42 +1,42 @@
 {
-    "updated":  "2026-12-20T10:02:05Z",
+    "updated":  "2026-12-21T15:25:40Z",
     "method":  "vs. 10min stanice CHMU, poslednich 3 dni. weight_temp = softmax(-MAE teploty 2 m / 0.7); weight_precip = softmax(-Brier srazek (prah 0.1 mm) / 0.05); obe s podlahou 0.05. \u0027weight\u0027 = weight_temp (zpetna kompatibilita)",
     "per_model":  {
                       "ecmwf_ifs025":  {
-                                           "mae_t":  1.53,
-                                           "n":  230,
-                                           "weight":  0.32,
-                                           "weight_temp":  0.32,
-                                           "brier_precip":  0,
-                                           "n_precip":  230,
-                                           "weight_precip":  0.25
+                                           "mae_t":  1.39,
+                                           "n":  252,
+                                           "weight":  0.332,
+                                           "weight_temp":  0.332,
+                                           "brier_precip":  0.119,
+                                           "n_precip":  252,
+                                           "weight_precip":  0.117
                                        },
                       "icon_d2":  {
-                                      "mae_t":  1.67,
-                                      "n":  230,
-                                      "weight":  0.26,
-                                      "weight_temp":  0.26,
-                                      "brier_precip":  0,
-                                      "n_precip":  230,
-                                      "weight_precip":  0.25
+                                      "mae_t":  1.52,
+                                      "n":  252,
+                                      "weight":  0.278,
+                                      "weight_temp":  0.278,
+                                      "brier_precip":  0.0754,
+                                      "n_precip":  252,
+                                      "weight_precip":  0.281
                                   },
                       "icon_eu":  {
-                                      "mae_t":  1.70,
-                                      "n":  230,
-                                      "weight":  0.249,
-                                      "weight_temp":  0.249,
-                                      "brier_precip":  0,
-                                      "n_precip":  230,
-                                      "weight_precip":  0.25
+                                      "mae_t":  1.64,
+                                      "n":  252,
+                                      "weight":  0.232,
+                                      "weight_temp":  0.232,
+                                      "brier_precip":  0.0516,
+                                      "n_precip":  252,
+                                      "weight_precip":  0.453
                                   },
                       "gfs_seamless":  {
-                                           "mae_t":  1.96,
-                                           "n":  230,
-                                           "weight":  0.171,
-                                           "weight_temp":  0.171,
-                                           "brier_precip":  0,
-                                           "n_precip":  230,
-                                           "weight_precip":  0.25
+                                           "mae_t":  1.91,
+                                           "n":  252,
+                                           "weight":  0.159,
+                                           "weight_temp":  0.159,
+                                           "brier_precip":  0.1071,
+                                           "n_precip":  252,
+                                           "weight_precip":  0.149
                                        }
                   },
     "points":  {
@@ -46,20 +46,20 @@
                                     "dist_km":  23.2,
                                     "per_model":  {
                                                       "ecmwf_ifs025":  {
-                                                                           "mae":  1.52,
-                                                                           "n":  57
+                                                                           "mae":  1.45,
+                                                                           "n":  63
                                                                        },
                                                       "icon_d2":  {
-                                                                      "mae":  2.16,
-                                                                      "n":  57
+                                                                      "mae":  2.03,
+                                                                      "n":  63
                                                                   },
                                                       "icon_eu":  {
-                                                                      "mae":  1.90,
-                                                                      "n":  57
+                                                                      "mae":  1.96,
+                                                                      "n":  63
                                                                   },
                                                       "gfs_seamless":  {
-                                                                           "mae":  2.26,
-                                                                           "n":  57
+                                                                           "mae":  2.32,
+                                                                           "n":  63
                                                                        }
                                                   }
                                 },
@@ -69,20 +69,20 @@
                                   "dist_km":  22.4,
                                   "per_model":  {
                                                     "ecmwf_ifs025":  {
-                                                                         "mae":  1.84,
-                                                                         "n":  58
+                                                                         "mae":  1.75,
+                                                                         "n":  63
                                                                      },
                                                     "icon_d2":  {
-                                                                    "mae":  2.32,
-                                                                    "n":  58
+                                                                    "mae":  1.97,
+                                                                    "n":  63
                                                                 },
                                                     "icon_eu":  {
-                                                                    "mae":  2.41,
-                                                                    "n":  58
+                                                                    "mae":  2.12,
+                                                                    "n":  63
                                                                 },
                                                     "gfs_seamless":  {
-                                                                         "mae":  2.44,
-                                                                         "n":  58
+                                                                         "mae":  2.11,
+                                                                         "n":  63
                                                                      }
                                                 }
                               },
@@ -92,20 +92,20 @@
                                      "dist_km":  3.7,
                                      "per_model":  {
                                                        "ecmwf_ifs025":  {
-                                                                            "mae":  1.70,
-                                                                            "n":  58
+                                                                            "mae":  1.50,
+                                                                            "n":  63
                                                                         },
                                                        "icon_d2":  {
-                                                                       "mae":  1.82,
-                                                                       "n":  58
+                                                                       "mae":  1.59,
+                                                                       "n":  63
                                                                    },
                                                        "icon_eu":  {
-                                                                       "mae":  2.03,
-                                                                       "n":  58
+                                                                       "mae":  1.78,
+                                                                       "n":  63
                                                                    },
                                                        "gfs_seamless":  {
-                                                                            "mae":  2.43,
-                                                                            "n":  58
+                                                                            "mae":  2.20,
+                                                                            "n":  63
                                                                         }
                                                    }
                                  },
@@ -115,20 +115,20 @@
                                     "dist_km":  2.2,
                                     "per_model":  {
                                                       "ecmwf_ifs025":  {
-                                                                           "mae":  1.04,
-                                                                           "n":  57
+                                                                           "mae":  0.87,
+                                                                           "n":  63
                                                                        },
                                                       "icon_d2":  {
-                                                                      "mae":  0.36,
-                                                                      "n":  57
+                                                                      "mae":  0.48,
+                                                                      "n":  63
                                                                   },
                                                       "icon_eu":  {
-                                                                      "mae":  0.44,
-                                                                      "n":  57
+                                                                      "mae":  0.72,
+                                                                      "n":  63
                                                                   },
                                                       "gfs_seamless":  {
-                                                                           "mae":  0.70,
-                                                                           "n":  57
+                                                                           "mae":  1.01,
+                                                                           "n":  63
                                                                        }
                                                   }
                                 }
@@ -139,7 +139,7 @@
                                            {
                                                "cape_min":  0,
                                                "cape_max":  300,
-                                               "n":  5732,
+                                               "n":  5734,
                                                "storm_pct":  2
                                            },
                                            {
